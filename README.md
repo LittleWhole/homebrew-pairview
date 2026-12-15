@@ -7,4 +7,6 @@ brew tap LittleWhole/pairview
 brew install --cask pairview
 ```
 
-Separate Intel and Apple Silicon packages are selected automatically. Pairview is currently unsigned and not notarized.
+Homebrew selects the Intel or Apple Silicon package automatically. Upgrade an existing installation with `brew update && brew upgrade --cask pairview`.
+
+Pairview 0.3.2 is signed ad hoc, not notarized by Apple. See [Opening Pairview on macOS](https://github.com/LittleWhole/pairview#opening-pairview-on-macos) for first-launch guidance.
